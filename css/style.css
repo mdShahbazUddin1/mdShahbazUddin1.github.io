@@ -1596,41 +1596,6 @@ html {
   filter: drop-shadow(0 0 8px rgba(0, 120, 255, 0.6));
 }
 
-/* Skills Section Animation */
-.skills-card {
-  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-  padding: 20px;
-  border-radius: 12px;
-  background: rgba(0, 120, 255, 0.05);
-  border: 2px solid rgba(0, 120, 255, 0.1);
-}
-
-.skills-card:hover {
-  transform: translateY(-10px) scale(1.05);
-  background: rgba(0, 120, 255, 0.1);
-  border: 2px solid #0078ff;
-  box-shadow: 0 15px 30px rgba(0, 120, 255, 0.2);
-}
-
-.skills-card-img {
-  transition: all 0.3s ease;
-}
-
-.skills-card:hover .skills-card-img {
-  transform: scale(1.15) rotate(-5deg);
-  filter: drop-shadow(0 0 10px rgba(0, 120, 255, 0.4));
-}
-
-.skills-card-name {
-  transition: all 0.3s ease;
-  font-weight: 600;
-  color: #0078ff;
-}
-
-.skills-card:hover .skills-card-name {
-  font-size: 1.1rem;
-}
-
 /* About Section Animation */
 .about-img img {
   transition: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
@@ -2017,66 +1982,54 @@ html {
   font-weight: bolder;
 }
 
-/* My skill work start */
-#main_skill {
-  width: 75%;
-  /* border: 1px solid red; */
-  height: auto;
-  margin: auto;
-}
-#main_skill > h5 {
-  text-align: center;
-  /* text-decoration: underline; */
-  margin-top: 20px;
-  margin-bottom: 8px;
-}
-.sub_skill {
+.tech-stack-grid {
+  width: min(1120px, 90%);
+  margin: 0 auto 50px;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 40px;
-}
-.sub_skill > div {
-  /* border: 2px solid blue; */
-  height: auto;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
 }
 
-.sub_skill > div > div {
-  /* border: 2px solid rgb(0, 255, 76); */
-  height: auto;
-  text-align: center;
-}
-#main_skill img {
-  width: 45%;
-}
-
-@media screen and (min-width: 650px) and (max-width: 1024px) {
-  #main_skill {
-    width: 90%;
-  }
-  .sub_skill {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 10px 40px;
-  }
-  #main_skill > h5 {
-    margin-bottom: 10px;
-  }
-}
-@media screen and (min-width: 100px) and (max-width: 649px) {
-  #main_skill {
-    width: 90%;
-  }
-  .sub_skill {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 10px 40px;
-  }
-  #main_skill > h5 {
-    margin-bottom: 10px;
-  }
+.tech-stack-group {
+  padding: 24px;
+  border: 1px solid rgba(0, 120, 255, 0.14);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
 }
 
-/* My skill work end */
+.tech-stack-group h5 {
+  margin: 0 0 16px;
+  color: #1e1e1e;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tech-tags span {
+  padding: 7px 12px;
+  border: 1px solid rgba(0, 120, 255, 0.14);
+  border-radius: 20px;
+  background: rgba(0, 120, 255, 0.06);
+  color: #315a82;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+@media screen and (max-width: 649px) {
+  .tech-stack-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tech-stack-group {
+    padding: 20px;
+  }
+}
 
 /* Git-stats start */
 
